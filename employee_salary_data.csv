@@ -1,0 +1,11 @@
+EmployeeID,Name,Age,Gender,Department,JobRole,Education,ExperienceYears,JoiningYear,PerformanceRating,BaseSalary,Bonus,OvertimePay,Deductions,NetSalary,City
+E001,Rahul Sharma,25,Male,IT,Software Engineer,Bachelor,2,2023,4,45000,5000,2000,3000,49000,Bangalore
+E002,Ananya Verma,28,Female,HR,HR Executive,Master,5,2020,3,40000,3000,1500,2500,42000,Delhi
+E003,Amit Patel,35,Male,Finance,Financial Analyst,Master,10,2015,5,85000,10000,4000,7000,92000,Mumbai
+E004,Priya Singh,30,Female,IT,Data Analyst,Bachelor,6,2019,4,65000,6000,2500,4500,69000,Pune
+E005,Karan Mehta,42,Male,Operations,Operations Manager,MBA,18,2007,5,95000,15000,3000,9000,104000,Ahmedabad
+E006,Neha Kapoor,26,Female,Marketing,Marketing Executive,Bachelor,3,2022,3,42000,3500,1200,2000,44700,Chandigarh
+E007,Suresh Iyer,50,Male,Finance,Finance Manager,MBA,25,1999,5,120000,20000,5000,15000,130000,Chennai
+E008,Pooja Nair,29,Female,IT,ML Engineer,Master,6,2019,4,75000,8000,3000,5000,81000,Bangalore
+E009,Arjun Rao,33,Male,Sales,Sales Manager,MBA,9,2016,4,70000,12000,4000,6000,80000,Hyderabad
+E010,Simran Kaur,24,Female,HR,HR Intern,Bachelor,1,2024,2,25000,1000,500,1000,25500,Amritsar
